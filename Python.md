@@ -1,0 +1,3 @@
+Python é uma linguagem de programação de alto nível. Bem simples e versátil, trata-se de uma linguagem multiplataforma. Python é multiparadigma, ou seja, é possível programar com base em diferentes estilos de programação (orientada a objetos, funcional, procedural, etc)
+
+É uma linguagem interpretada, portanto, não gera arquivos executáveis como acontece em C. Ela contém um interpretador responsável por traduzir o código fonte em linguagem de máquina e enviar para o ambiente PVM (python virtual Machine), que executa o programa.
